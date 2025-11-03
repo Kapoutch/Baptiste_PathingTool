@@ -1,0 +1,21 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements" xmlns:uie="UnityEditor.UIElements" editor-extension-mode="False">
+    <ui:Button text="Button print" name="button1" selectable="false" focusable="false" />
+    <ui:Button text="Button cube" name="button2" focusable="false" />
+    <ui:FloatField label="xposition" value="42.2" name="xposition" focusable="false">
+        <Bindings>
+            <ui:DataBinding property="value" data-source-path="m_waypoints[0].x" data-source="project://database/Assets/NewScriptableObjectScript.asset?fileID=11400000&amp;guid=e8f3596239a91ea47bb4c76cb12203f8&amp;type=2#NewScriptableObjectScript" binding-mode="TwoWay" />
+        </Bindings>
+    </ui:FloatField>
+    <ui:FloatField label="ypostition" value="42.2" name="yposition" focusable="false">
+        <Bindings>
+            <ui:DataBinding property="value" data-source-path="m_waypoints[0].y" data-source="project://database/Assets/NewScriptableObjectScript.asset?fileID=11400000&amp;guid=e8f3596239a91ea47bb4c76cb12203f8&amp;type=2#NewScriptableObjectScript" binding-mode="TwoWay" />
+        </Bindings>
+    </ui:FloatField>
+    <ui:FloatField label="zposition" value="42.2" name="zposition" focusable="false">
+        <Bindings>
+            <ui:DataBinding property="value" data-source-path="m_waypoints[0].z" data-source="project://database/Assets/NewScriptableObjectScript.asset?fileID=11400000&amp;guid=e8f3596239a91ea47bb4c76cb12203f8&amp;type=2#NewScriptableObjectScript" binding-mode="TwoWay" />
+        </Bindings>
+    </ui:FloatField>
+    <ui:Button text="Create Waypoint" name="button3" />
+    <ui:Button text="Launch the missile" name="button4" />
+</ui:UXML>

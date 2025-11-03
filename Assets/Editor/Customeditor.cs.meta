@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: b8e7b2b6ec118b54296cf03ba70f8598
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences:
+  - m_ViewDataDictionary: {instanceID: 0}
+  - m_VisualTreeAsset: {fileID: 9197481963319205126, guid: 92155dfc527110b42aed8b32810e5b6c, type: 3}
+  - newScriptableObjectScript: {fileID: 11400000, guid: e8f3596239a91ea47bb4c76cb12203f8, type: 2}
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
