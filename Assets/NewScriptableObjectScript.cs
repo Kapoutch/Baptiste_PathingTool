@@ -8,8 +8,10 @@ public class NewScriptableObjectScript : ScriptableObject
 {
     [SerializeField]
 
-    public List<Vector3> m_waypoints;
+    private List<Vector3> m_waypoints;
 
     public List<Vector3> Waypoint 
     { get => m_waypoints; set => m_waypoints = value; }
+
+    public float speed;
 }

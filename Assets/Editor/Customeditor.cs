@@ -20,7 +20,11 @@ public class Customeditor : EditorWindow
 
     private bool waiting = false;
 
-    private Vector3 scaleChange;
+    private int lastwaypoint;
+
+    private bool spherespawned;
+
+    private GameObject sphere;
 
     public NewScriptableObjectScript newScriptableObjectScript;
 
@@ -104,8 +108,35 @@ public class Customeditor : EditorWindow
 
     void OnButtonClicked4()
     {
-        GameObject sphere = GameObject.CreatePrimitive(PrimitiveType.Sphere);
+        if (sphere == null)
+        {
+            sphere = GameObject.CreatePrimitive(PrimitiveType.Sphere);
+        }
+        
         sphere.transform.position = newScriptableObjectScript.Waypoint[0];
+        spherespawned = true;
+        lastwaypoint = 0;
+    }
+
+    void Update()
+    {
+        if (spherespawned)
+        {
+            if (lastwaypoint + 1 <= newScriptableObjectScript.Waypoint.Count - 1)
+            {
+                sphere.transform.position = Vector3.MoveTowards(sphere.transform.position, newScriptableObjectScript.Waypoint[lastwaypoint + 1], newScriptableObjectScript.speed * Time.deltaTime);
+            
+                if (sphere.transform.position == newScriptableObjectScript.Waypoint[lastwaypoint + 1 ])
+                {
+                    lastwaypoint += 1;
+                }
+            }
+
+            else
+            {
+                spherespawned = false;
+            }  
+        }
     }
 }
 

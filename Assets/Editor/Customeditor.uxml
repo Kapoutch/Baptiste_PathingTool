@@ -18,4 +18,9 @@
     </ui:FloatField>
     <ui:Button text="Create Waypoint" name="button3" />
     <ui:Button text="Launch the missile" name="button4" />
+    <ui:FloatField label="Speed" value="5">
+        <Bindings>
+            <ui:DataBinding property="value" data-source-path="speed" data-source="project://database/Assets/NewScriptableObjectScript.asset?fileID=11400000&amp;guid=e8f3596239a91ea47bb4c76cb12203f8&amp;type=2#NewScriptableObjectScript" binding-mode="TwoWay" />
+        </Bindings>
+    </ui:FloatField>
 </ui:UXML>
