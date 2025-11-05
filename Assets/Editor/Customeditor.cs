@@ -13,6 +13,7 @@ public class Customeditor : EditorWindow
     private Button button2;
     private Button button3;
     private Button button4;
+    private Button button5;
 
     private FloatField xposition;
     private FloatField yposition;
@@ -57,11 +58,13 @@ public class Customeditor : EditorWindow
         zposition = root.Query<FloatField>("zposition");
         button3 = root.Query<Button>("button3");
         button4 = root.Query<Button>("button4");
+        button5 = root.Query<Button>("button5");
 
         button1.clickable.clicked += OnButtonClicked;
         button2.clickable.clicked += OnButtonClicked2;
         button3.clickable.clicked += OnButtonClicked3;
         button4.clickable.clicked += OnButtonClicked4;
+        button5.clickable.clicked += OnButtonClicked5;
 
         for (int i = 0; i < newScriptableObjectScript.Waypoint.Count; i++)
         {
@@ -125,8 +128,8 @@ public class Customeditor : EditorWindow
             if (lastwaypoint + 1 <= newScriptableObjectScript.Waypoint.Count - 1)
             {
                 sphere.transform.position = Vector3.MoveTowards(sphere.transform.position, newScriptableObjectScript.Waypoint[lastwaypoint + 1], newScriptableObjectScript.speed * Time.deltaTime);
-            
-                if (sphere.transform.position == newScriptableObjectScript.Waypoint[lastwaypoint + 1 ])
+
+                if (sphere.transform.position == newScriptableObjectScript.Waypoint[lastwaypoint + 1])
                 {
                     lastwaypoint += 1;
                 }
@@ -135,8 +138,13 @@ public class Customeditor : EditorWindow
             else
             {
                 spherespawned = false;
-            }  
+            }
         }
+    }
+    
+    void OnButtonClicked5()
+    {
+        DestroyImmediate(sphere);
     }
 }
 

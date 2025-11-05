@@ -23,4 +23,5 @@
             <ui:DataBinding property="value" data-source-path="speed" data-source="project://database/Assets/NewScriptableObjectScript.asset?fileID=11400000&amp;guid=e8f3596239a91ea47bb4c76cb12203f8&amp;type=2#NewScriptableObjectScript" binding-mode="TwoWay" />
         </Bindings>
     </ui:FloatField>
+    <ui:Button text="Destroy missile&#10;" name="button5" />
 </ui:UXML>
